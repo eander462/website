@@ -415,5 +415,58 @@
 39.142,
 117.177,
 "Tianjin, China"
+],
+"Chiyoda-ku|Tokyo|JAPAN": [
+35.694,
+139.754,
+"Chiyoda (Tokyo), Japan"
+],
+"Dhaka||BANGLADESH": [
+23.71,
+90.407
+],
+"Lebanon|New Hampshire|UNITED STATES": [
+43.642,
+-72.252
+],
+"||COTE D'IVOIRE": [
+7.54,
+-5.55,
+"Côte d'Ivoire (city not specified)"
+],
+"||GHANA": [
+7.95,
+-1.02,
+"Ghana (city not specified)"
+],
+"||NIGERIA": [
+9.08,
+8.68,
+"Nigeria (city not specified)"
+],
+"||PERU": [
+-9.19,
+-75.02,
+"Peru (city not specified)"
+],
+"||RWANDA": [
+-1.94,
+29.87,
+"Rwanda (city not specified)"
+],
+"||SIERRA LEONE": [
+8.46,
+-11.78,
+"Sierra Leone (city not specified)"
+],
+"||TANZANIA, UNITED REPUBLIC OF": [
+-6.37,
+34.89,
+"Tanzania (city not specified)"
+],
+"||UGANDA": [
+1.37,
+32.29,
+"Uganda (city not specified)"
 ]
 }

@@ -23,6 +23,10 @@
 24.45118,
 54.39696
 ],
+"Abu Dhabi||UNITED ARAB EMIRATES": [
+24.45118,
+54.39696
+],
 "Albuquerque|New Mexico|UNITED STATES": [
 35.08449,
 -106.65114
@@ -38,6 +42,10 @@
 "Allston|Massachusetts|UNITED STATES": [
 42.35843,
 -71.12589
+],
+"Amaravati|Andhra Pradesh|INDIA": [
+20.93333,
+77.75
 ],
 "Ames|Iowa|UNITED STATES": [
 42.03471,
@@ -419,6 +427,10 @@
 32.72541,
 -97.32085
 ],
+"Fortaleza|Ceara|BRAZIL": [
+-3.71722,
+-38.54306
+],
 "Frankfurt am Main||GERMANY": [
 50.11552,
 8.68417
@@ -450,6 +462,10 @@
 "Grand Rapids|Michigan|UNITED STATES": [
 42.96336,
 -85.66809
+],
+"Greater Noida|Uttar Pradesh|INDIA": [
+28.49615,
+77.53601
 ],
 "Greensboro|North Carolina|UNITED STATES": [
 36.07264,
@@ -843,6 +859,10 @@
 40.71427,
 -74.00597
 ],
+"Newark|Delaware|UNITED STATES": [
+39.68372,
+-75.74966
+],
 "Newport Beach|California|UNITED STATES": [
 33.61891,
 -117.92895
@@ -1026,6 +1046,10 @@
 "San Luis Obispo|California|UNITED STATES": [
 35.28275,
 -120.65962
+],
+"Santa Barbara|California|UNITED STATES": [
+34.42083,
+-119.69819
 ],
 "Santa Monica|California|UNITED STATES": [
 34.01949,
@@ -1306,6 +1330,10 @@
 "Worcester|Massachusetts|UNITED STATES": [
 42.26259,
 -71.80229
+],
+"WuHan|Hu Bei|CHINA": [
+30.58333,
+114.26667
 ],
 "Wuhan|Hubei|CHINA": [
 30.58333,
