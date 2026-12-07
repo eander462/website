@@ -1,6 +1,563 @@
 <JOE_EXPORT>
 <year joe_year_ID="2026">
 <issue joe_issue_ID="2">
+	<position jp_id="111478672">
+		<jp_section>Full-Time Nonacademic</jp_section>
+		<jp_title>Data Scientist</jp_title>
+		<jp_institution>Allegheny County Department of Human Services</jp_institution>
+		<jp_division></jp_division>
+		<jp_department></jp_department>
+		<jp_salary_range></jp_salary_range>
+		<jp_agency_insertion_num></jp_agency_insertion_num>
+		<jp_application_deadline>2027-01-31 00:00:00</jp_application_deadline>
+		<jp_full_text>At Allegheny County (PA) Department of Human Services, our mission is to improve the welfare of the County’s most vulnerable residents. We operate, influence, and fund over $1 billion of essential services annually, including treatment for mental health and addiction, homeless services, and child protective services. Over the past 20 years, we have built a national reputation for being on the cutting edge of state and local governments using data and technology to innovate in the delivery of public services.
+
+We’re looking for economists with depth in applied microeconomics and causal inference to join our team as a Data Scientist. As a Data Scientist, you will be expected to contribute to a wide range of challenging problems, including randomized experiments, pricing and contract design, and non-experimental and detailed descriptive analyses. 
+
+We are looking for someone who:
+ Has a track record of applied research and/or industry experience in building machine learning or causal models to answer real-world problems.
+ Has a desire to do end-to-end applied research on an early-stage team, from idea scoping and prioritization to analysis and insights delivery.
+ Maintains a flexible approach to problem solving, prioritizing impact over technical complexity.</jp_full_text>
+		<jp_keywords>Public Economics
+Labor Economics
+Health Economics
+Applied Microeconomics
+Causal Inference</jp_keywords>
+		<jp_status></jp_status>
+		<jp_new></jp_new>
+			<locations>
+			<location id="36712">
+			<country>UNITED STATES</country>
+			<state>Pennsylvania</state>
+			<city>Pittsburgh</city>
+			</location>
+			</locations>
+			<JEL_Classifications>
+			<jel_class id="61690">
+			<jc_code>D</jc_code>
+			<jc_description>Microeconomics</jc_description>
+			</jel_class>
+			<jel_class id="61691">
+			<jc_code>H</jc_code>
+			<jc_description>Public Economics</jc_description>
+			</jel_class>
+			<jel_class id="61692">
+			<jc_code>I</jc_code>
+			<jc_description>Health, Education, and Welfare</jc_description>
+			</jel_class>
+			<jel_class id="61693">
+			<jc_code>J</jc_code>
+			<jc_description>Labor and Demographic Economics</jc_description>
+			</jel_class>
+			<jel_class id="61694">
+			<jc_code>R</jc_code>
+			<jc_description>Urban, Rural, Regional, Real Estate, and Transportation Economics</jc_description>
+			</jel_class>
+			</JEL_Classifications>
+	</position>
+	<position jp_id="111478704">
+		<jp_section>US: Full-Time Academic (Permanent, Tenure Track or Tenured)</jp_section>
+		<jp_title>Clinical Assistant Professor</jp_title>
+		<jp_institution>Georgia State University</jp_institution>
+		<jp_division>Andrew Young School of Policy Studies</jp_division>
+		<jp_department>Economics</jp_department>
+		<jp_salary_range></jp_salary_range>
+		<jp_agency_insertion_num></jp_agency_insertion_num>
+		<jp_application_deadline>2026-12-31 00:00:00</jp_application_deadline>
+		<jp_full_text>The Department of Economics in the Andrew Young School of Policy Studies invites applications for a full-time, non-tenure track position at the rank of Clinical Assistant Professor, starting in August 2027. This position involves substantial teaching responsibilities in a wide range of both lower and upper-level undergraduate courses.  This position also involves significant program-building activities and departmental service responsibilities related to the School’s economics degree programs. This position is subject to annual review with potential promotion pathways (e.g., Clinical Associate Professor and Clinical Full Professor). Applicants must have earned a Ph.D. in Economics by August 2027 and served as instructor of record for at least one undergraduate course in economics.  
+
+The preferred candidate for this position will have demonstrated that they are promising or established educators in economics and who are interested in a teaching-focused career. Applicants should be excited about the opportunity to teach undergraduate courses and developing and sharing best practices for teaching a broad range of learners, particularly relevant with the rapidly changing environment for higher education in the age of AI. Preference will be given to applicants with considerable teaching experience with documented effectiveness and/or the potential to be an effective instructor. Teaching experience or the demonstrated potential to teach courses in any or several of the following areas at the undergraduate level are a plus: econometrics, math for economics, data analysis (quant methods or coding), senior thesis (capstone courses), and contributing to our core courses (principles of macroeconomics and principles of microeconomics). Preference will also be given to applicants with experience or the demonstrated potential to teach master’s level courses. 
+
+Applicants should submit a curriculum vita, a cover letter, a Statement of Teaching and Mentoring, Teaching Dossier including evidence of effective instruction, and contact information for three references. Applications must be submitted through PeopleAdmin, Georgia State University’s talent acquisition system ( http://facultycareers.gsu.edu/hr/postings/7603 ). Complete applications received by December 31, 2026 will receive full consideration. Candidates will be considered until the position is filled. 
+
+Georgia State University is an equal opportunity employer. 
+</jp_full_text>
+		<jp_keywords>Economic Education
+Teaching of Economics
+Pedagogy </jp_keywords>
+		<jp_status></jp_status>
+		<jp_new></jp_new>
+			<locations>
+			<location id="36744">
+			<country>UNITED STATES</country>
+			<state>Georgia</state>
+			<city>Atlanta</city>
+			</location>
+			</locations>
+			<JEL_Classifications>
+			<jel_class id="61773">
+			<jc_code>A2</jc_code>
+			<jc_description>Economic Education and Teaching of Economics</jc_description>
+			</jel_class>
+			</JEL_Classifications>
+	</position>
+	<position jp_id="111478676">
+		<jp_section>US: Other Academic (Visiting or Temporary)</jp_section>
+		<jp_title>Postdoctoral Scholar</jp_title>
+		<jp_institution>Michigan State University</jp_institution>
+		<jp_division>College of Agriculture and Natural Resources</jp_division>
+		<jp_department>Agricultural, Food, and Resource Economics</jp_department>
+		<jp_salary_range>63480-77076</jp_salary_range>
+		<jp_agency_insertion_num></jp_agency_insertion_num>
+		<jp_application_deadline>2027-01-31 00:00:00</jp_application_deadline>
+		<jp_full_text>As part of the Michigan State University Research Foundation Postdoctoral Scholars Program, the Department of Agricultural, Food, and Resource Economics (AFRE) seek a forthcoming or recent PhD to serve as an MSU Research Foundation Postdoctoral Scholar in applied microeconomics and health economics as part of the Rural Health Economics, Access, and Policy (RHEAP) Initiative. The MSU Research Foundation Postdoctoral Scholars Program, administered by the MSU Office of Research and Innovation, is a competitive program that provides recent PhDs with rigorous training and a trajectory to independence in research areas aligned with the U.S. Department of Health and Human Services (HHS), including the National Institutes of Health (NIH). The postdoctoral scholar will apply rigorous quasi-experimental methods to national, restricted-access federal microdata to study how health-care workforce policy, rural hospital closures and conversions, and telehealth shape access to care and downstream health outcomes, such as disability, hospitalization, and mortality, with particular attention to rural and underserved populations. The postdoctoral scholar will be mentored by Dr. Craig Carpenter and will collaborate with a research team comprised of faculty researchers and Extension professionals at Michigan State University and collaborating institutions on research projects conducted within the Federal Statistical Research Data Center (FSRDC) system.</jp_full_text>
+		<jp_keywords>Health economics
+Applied microeconomics
+Applied casual inference
+Quasi-experimental methods
+Quantitative analysis
+Econometric analysis
+Large datasets
+Restricted federal data
+Stata/SAS/R
+FSRDC
+Rural health
+Health-care data
+Independent research
+NIH grant development
+Peer-reviewed research/publications</jp_keywords>
+		<jp_status></jp_status>
+		<jp_new></jp_new>
+			<locations>
+			<location id="36717">
+			<country>UNITED STATES</country>
+			<state>Michigan</state>
+			<city>East Lansing</city>
+			</location>
+			</locations>
+			<JEL_Classifications>
+			<jel_class id="61706">
+			<jc_code>Q1</jc_code>
+			<jc_description>Agriculture</jc_description>
+			</jel_class>
+			</JEL_Classifications>
+	</position>
+	<position jp_id="111478674">
+		<jp_section>US: Other Academic (Visiting or Temporary)</jp_section>
+		<jp_title>Stanford Doerr Postdoctoral Fellowship in Applied Economics</jp_title>
+		<jp_institution>Stanford University</jp_institution>
+		<jp_division></jp_division>
+		<jp_department></jp_department>
+		<jp_salary_range></jp_salary_range>
+		<jp_agency_insertion_num></jp_agency_insertion_num>
+		<jp_application_deadline>2027-01-15 00:00:00</jp_application_deadline>
+		<jp_full_text>The Stanford Doerr School of Sustainability invites applications for a postdoctoral fellowship in applied economics, beginning in Fall 2027. The postdoc will work with Shanjun Li and other researchers on topics related to energy transition and sustainability challenges, including firm dynamics, innovation, and industrial and trade policies, as well as their implications for global competition, supply chain resilience, and diffusion of clean technologies.
+
+The position is initially for one year, offering a competitive annual salary and benefits package, with the possibility of extension based on satisfactory performance in the first year.
+
+Applicants should hold a Ph.D. in economics or a related field by the time of hire. Ideal candidates will have research experience in innovation and production network, strong skills in structural estimation or quantitative spatial modeling, and experience working with large datasets. The postdoc is expected to engage with researchers and participate in activities at both the Stanford Doerr School of Sustainability and the Freeman Spogli Institute for International Studies. 
+
+Applicants should submit a one-page letter of application, CV, job market paper, graduate school transcript, and at least two reference letters. For full consideration, please submit all materials by January 15, 2027.</jp_full_text>
+		<jp_keywords>Energy Economics
+Industrial Organization</jp_keywords>
+		<jp_status></jp_status>
+		<jp_new></jp_new>
+			<locations>
+			<location id="36714">
+			<country>UNITED STATES</country>
+			<state>California</state>
+			<city>Palo Alto</city>
+			</location>
+			</locations>
+			<JEL_Classifications>
+			<jel_class id="61701">
+			<jc_code>L1</jc_code>
+			<jc_description>Market Structure, Firm Strategy, and Market Performance</jc_description>
+			</jel_class>
+			<jel_class id="61702">
+			<jc_code>L6</jc_code>
+			<jc_description>Industry Studies: Manufacturing</jc_description>
+			</jel_class>
+			<jel_class id="61703">
+			<jc_code>Q4</jc_code>
+			<jc_description>Energy</jc_description>
+			</jel_class>
+			<jel_class id="61704">
+			<jc_code>F1</jc_code>
+			<jc_description>Trade</jc_description>
+			</jel_class>
+			</JEL_Classifications>
+	</position>
+	<position jp_id="111478707">
+		<jp_section>Full-Time Nonacademic</jp_section>
+		<jp_title>Postdoctoral Researcher</jp_title>
+		<jp_institution>World Bank</jp_institution>
+		<jp_division></jp_division>
+		<jp_department></jp_department>
+		<jp_salary_range></jp_salary_range>
+		<jp_agency_insertion_num></jp_agency_insertion_num>
+		<jp_application_deadline>2027-01-09 00:00:00</jp_application_deadline>
+		<jp_full_text>The Development Economics Vice-Presidency (DEC) of the World Bank, invites applications for postdoctoral Research Economist positions offered as Extended Term Consultant (ETC) appointments for an initial one-year term, renewable for up to two additional years. This is an open call in any field of economics, with particular emphasis on development economics. Fields of interest include, but are not limited to: energy, public administration, public finance, applied microeconomics, law and economics, international economics, financial economics, macroeconomics, poverty and inequality, gender, rural and agricultural economics, urban economics, natural resource and environmental economics, and the economics of climate change.  We encourage applications from anyone with a demonstrated interest in development economics and in public policy in developing countries.
+
+DEC is the main area where policy-relevant research is conducted at the World Bank. Successful applicants will support DEC research priorities, including the scaling of effective development policies and programs and the applications of artificial intelligence to practical development problems. These agendas span a broad range of economic fields, methods, and policy areas. Researchers will (1) conduct rigorous, policy-relevant research as part of DEC project teams, drawing on unique data, global operations, and collaborations with researchers; (2) work with DEC economists, World Bank operational teams, development partners, and policymakers in client countries to generate and apply evidence; and (3) contribute to high-quality research outputs and maintain strong ties to academia. Specific project assignments will reflect DEC research needs and the successful candidate’s expertise.  Candidates should be interested in contributing to collaborative research programs.
+
+We seek candidates with (i) strong analytical skills; (ii) a core interest in working closely with policymakers and communicating research to a non-academic audience; (iii) a strong record of, or prospects for, publication in high-quality peer-reviewed journals; and (iv) excellent spoken and written English, with additional language skills a strong asset. DEC will consider new PhDs as well as candidates with relevant postdoctoral academic or non-academic experience.
+
+Please submit a job market paper, CV with link to your website, and three academic references via the JOE online application system no later than January 9th.
+</jp_full_text>
+		<jp_keywords>Development Economics</jp_keywords>
+		<jp_status></jp_status>
+		<jp_new></jp_new>
+			<locations>
+			<location id="36748">
+			<country>UNITED STATES</country>
+			<state>District of Columbia</state>
+			<city>Washington</city>
+			</location>
+			</locations>
+			<JEL_Classifications>
+			<jel_class id="61783">
+			<jc_code>00</jc_code>
+			<jc_description>00 - Default: Any Field</jc_description>
+			</jel_class>
+			<jel_class id="61784">
+			<jc_code>O</jc_code>
+			<jc_description>Economic Development, Innovation, Technological Change, and Growth</jc_description>
+			</jel_class>
+			</JEL_Classifications>
+	</position>
+	<position jp_id="111478675">
+		<jp_section>US: Other Academic (Visiting or Temporary)</jp_section>
+		<jp_title>Postdoctoral Associate</jp_title>
+		<jp_institution>Yale University </jp_institution>
+		<jp_division></jp_division>
+		<jp_department>Center for Algorithms, Data, and Market Design</jp_department>
+		<jp_salary_range>105,000 USD</jp_salary_range>
+		<jp_agency_insertion_num></jp_agency_insertion_num>
+		<jp_application_deadline>2027-11-01 00:00:00</jp_application_deadline>
+		<jp_full_text>CADMY is offering several Postdoctoral Associate (PDA) positions designed for recent graduates of PhD programs working at the intersection of computer science, data science, and economics. We are particularly interested in candidates with a research focus on algorithms and theory of computation; machine learning and AI, including learning theory, LLMs, and alignment; algorithmic game theory and mechanism/market design; learning in strategic and multi-agent settings; causal inference; networks; and blockchains. We welcome applicants from computer science, economics, statistics, and data science. Candidates working in core computer science or machine learning are encouraged to apply; prior work in economics is not required.
+
+Applicants must have completed their PhD before the start of their appointment as a Postdoctoral Associate and are expected to demonstrate a strong record of research and publication.
+
+Postdoctoral Associates are expected to be present on the Yale campus three full days per week, contribute to research and publications, and participate in seminars and conferences at Yale. Postdoctoral Associates are strongly urged to reside in the New Haven area.
+
+The resident Postdoctoral Associate will start their appointment on July 1, 2027, or later based on mutual agreement, for the duration of one year. Postdoctoral Associates may apply for a second year of support. CADMY Postdoctoral Associates receive a salary of 105,000 USD per year plus Yale benefits, a travel/research stipend of 10,000 USD, and office space.
+
+All applications should include the following:
+
+ A cover letter describing your interest in the position and naming any CADMY faculty you would like to work with
+CV
+ A research statement (3 pages max)
+ One to three representative papers, including your job market paper if you have one (links to arXiv or working-paper versions are fine)
+ Two or three letters of recommendation
+
+Please submit application materials electronically via Interfolio: https://apply.interfolio.com/196204(Link is external) (Link opens in new window). Applications received by December 15, 2026, will receive full consideration. Appointment decisions will be made on a rolling basis until the positions are filled. If you have specific questions about the position for which you are applying, please contact cadmy@yale.edu.
+
+Yale University considers applicants for employment without regard to, and does not discriminate on the basis of, an individual’s sex, race, color, religion, age, disability, status as a veteran, or national or ethnic origin; nor does Yale discriminate on the basis of sexual orientation or gender identity or expression. Title IX of the Education Amendments of 1972 protects people from sex discrimination in educational programs and activities at institutions that receive federal financial assistance. Questions regarding Title IX may be referred to the University’s Title IX Coordinator, at TitleIX@yale.edu, or to the U.S. Department of Education, Office for Civil Rights, 8th Floor, Five Post Office Square, Boston MA 02109-3921. Telephone: 617.289.0111, Fax: 617.289.0150, TDD: 800.877.8339, or Email: ocr.boston@ed.gov.</jp_full_text>
+		<jp_keywords>Computer Science
+Data Science
+Economics
+Algorithms
+Blockchains
+Cryptocurrency
+Causal inference
+Game theory
+Learning
+Machine learning
+Market design
+Networks</jp_keywords>
+		<jp_status></jp_status>
+		<jp_new></jp_new>
+			<locations>
+			<location id="36715">
+			<country>UNITED STATES</country>
+			<state>Connecticut</state>
+			<city>New Haven</city>
+			</location>
+			</locations>
+			<JEL_Classifications>
+			<jel_class id="61705">
+			<jc_code>00</jc_code>
+			<jc_description>00 - Default: Any Field</jc_description>
+			</jel_class>
+			</JEL_Classifications>
+	</position>
+	<position jp_id="111478668">
+		<jp_section>Full-Time Nonacademic</jp_section>
+		<jp_title>Economist / Researcher</jp_title>
+		<jp_institution>Banco de la República (Colombian Central Bank)</jp_institution>
+		<jp_division></jp_division>
+		<jp_department></jp_department>
+		<jp_salary_range></jp_salary_range>
+		<jp_agency_insertion_num></jp_agency_insertion_num>
+		<jp_application_deadline>2027-06-02 00:00:00</jp_application_deadline>
+		<jp_full_text>Banco de la República, the Colombian central bank, is seeking to hire new or experienced Ph.D. economists to join its team as researchers/economists.  
+  
+Successful candidates will be expected to conduct high-quality, policy-relevant research for publication in peer-reviewed journals and to prepare reports for the Bank’s senior management. Areas of interest include macroeconomic theory, applied macroeconomics, macroeconometrics, and public economics.  
+    
+Applicants should submit a CV, a sample of recent research, three reference letters, and a cover letter explaining their interest in working for Banco de la Republica.  
+  
+Questions regarding the application process may be directed to jcarraro@banrep.gov.co or jospinte@banrep.gov.co. Selected candidates will be contacted directly to arrange interviews and flyouts. Applications will be accepted on a rolling basis until all positions are filled.  
+</jp_full_text>
+		<jp_keywords></jp_keywords>
+		<jp_status></jp_status>
+		<jp_new></jp_new>
+			<locations>
+			<location id="36709">
+			<country>COLOMBIA</country>
+			<state>Cundinamarca</state>
+			<city>Bogotá</city>
+			</location>
+			</locations>
+			<JEL_Classifications>
+			<jel_class id="61677">
+			<jc_code>E</jc_code>
+			<jc_description>Macroeconomics and Monetary Economics</jc_description>
+			</jel_class>
+			<jel_class id="61678">
+			<jc_code>F3</jc_code>
+			<jc_description>International Finance</jc_description>
+			</jel_class>
+			<jel_class id="61679">
+			<jc_code>F4</jc_code>
+			<jc_description>Macroeconomic Aspects of International Trade and Finance</jc_description>
+			</jel_class>
+			<jel_class id="61680">
+			<jc_code>H</jc_code>
+			<jc_description>Public Economics</jc_description>
+			</jel_class>
+			</JEL_Classifications>
+	</position>
+	<position jp_id="111478701">
+		<jp_section>Full-Time Nonacademic</jp_section>
+		<jp_title>Research Scientist</jp_title>
+		<jp_institution>Meta Platforms, Inc</jp_institution>
+		<jp_division></jp_division>
+		<jp_department></jp_department>
+		<jp_salary_range></jp_salary_range>
+		<jp_agency_insertion_num></jp_agency_insertion_num>
+		<jp_application_deadline>2027-03-31 00:00:00</jp_application_deadline>
+		<jp_full_text>Our team's mission is to improve the way we make decisions and measure impact both within and outside of Meta. We collect and analyze rich survey and behavioral datasets to understand new challenges, solve problems, and shape decisions. We are looking for quantitative social scientists with experience answering complex research questions to join us in this effort.
+
+Our interdisciplinary team includes those with expertise in statistical inference, survey methodology, causal inference and econometrics, regression modeling, exploratory data analysis, and mathematical demography, among other areas. In this role, you’ll own research end-to-end. This means you’ll navigate trade-offs while designing projects, proposing appropriate methodologies, analyzing data, and communicating results to broad audiences in order to drive impactful decisions.
+
+Strong candidates may include social scientists, applied statisticians, or other applied researchers with expertise in quantitative research methods, experience working with large datasets and relational databases, and experience with survey methodology (e.g., bias correction, sampling). We are looking for candidates who can demonstrate methodological rigor, experience communicating research findings in writing and in presentations to technical and non-technical stakeholders, and the ability to make research design choices that balance competing tradeoffs effectively.
+
+Research Scientist Responsibilities
+Develop a research agenda and drive research projects from end-to-end
+Collaborate with cross-functional teams across the company to define relevant research questions
+Design and deploy appropriate research methodologies to answer those questions
+Develop innovative new approaches to resolve challenging problems
+Provide teams with usable measurement strategies and methodologies to make better decisions
+Deliver insights and recommendations clearly to relevant audiences
+
+Minimum Qualifications
+2+ years of experience in quantitative research, data analysis, or a related field
+Bachelor's, Master's or Ph.D. in the social sciences (e.g., Economics, Political Science, Sociology, Psychology, Communication), or in a quantitative field (e.g., Statistics, Informatics, Econometrics)
+Demonstrated experience in designing original research to address complex questions
+Demonstrated expertise in data manipulation and analysis software and programming languages (Python/R, SQL)
+Expertise and applied experience in measurement (e.g., survey design and analysis, experiment design, bias correction, measurement models, data collection, log data) and statistical inference (e.g., causal, Bayesian, machine learning)
+Experience initiating and driving research projects to completion with minimal guidance
+Experience communicating analyses and results to broad audiences
+Demonstrated ability to distill and communicate research insights to influence others' thinking, decision-making, and actions
+
+Preferred Qualifications
+Demonstrated ongoing AI skill development (e.g., prompt/context engineering, agent orchestration) and staying current with emerging AI technologies
+Experience adhering to and implementing responsible, ethical AI practices (e.g., risk assessment, bias mitigation, quality and accuracy reviews)
+Demonstrated ability to integrate AI tools to optimize/redesign workflows and drive measurable impact (e.g., efficiency gains, quality improvements)
+Familiarity with qualitative research (e.g., focus groups, interviews, cognitive testing)
+
+United States of America: $147,000/year to $208,000/year + bonus + equity + benefits
+Individual compensation is determined by skills, qualifications, experience, and location. Compensation details listed in this posting reflect the base hourly rate, monthly rate, or annual salary only, and do not include bonus, equity or sales incentives, if applicable. In addition to base compensation, Meta offers benefits. Learn more about benefits at Meta.
+
+Equal Employment Opportunity
+Meta is proud to be an Equal Employment Opportunity employer. We do not discriminate based upon race, religion, color, national origin, sex (including pregnancy, childbirth, reproductive health decisions, or related medical conditions), sexual orientation, gender identity, gender expression, age, status as a protected veteran, status as an individual with a disability, genetic information, political views or activity, or other applicable legally protected characteristics. 
+
+Meta is committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures.
+</jp_full_text>
+		<jp_keywords>Economics, Tech, Social Networks, Advertising, Economics and Policy Research</jp_keywords>
+		<jp_status></jp_status>
+		<jp_new></jp_new>
+			<locations>
+			<location id="36740">
+			<country>UNITED STATES</country>
+			<state>California</state>
+			<city>Menlo Park</city>
+			</location>
+			<location id="36741">
+			<country>UNITED STATES</country>
+			<state>Washington</state>
+			<city>Seattle</city>
+			</location>
+			<location id="36742">
+			<country>UNITED STATES</country>
+			<state>New York</state>
+			<city>New York</city>
+			</location>
+			</locations>
+			<JEL_Classifications>
+			<jel_class id="61767">
+			<jc_code>00</jc_code>
+			<jc_description>00 - Default: Any Field</jc_description>
+			</jel_class>
+			</JEL_Classifications>
+	</position>
+	<position jp_id="111478667">
+		<jp_section>International: Full-Time Academic (Permanent, Tenure Track or Tenured)</jp_section>
+		<jp_title>Assistant or Associate Professor </jp_title>
+		<jp_institution>University of Los Andes </jp_institution>
+		<jp_division>Management and Public Policy </jp_division>
+		<jp_department>School of Management</jp_department>
+		<jp_salary_range></jp_salary_range>
+		<jp_agency_insertion_num></jp_agency_insertion_num>
+		<jp_application_deadline>2027-01-09 00:00:00</jp_application_deadline>
+		<jp_full_text>The School of Management at the University of Los Andes (Bogotá, Colombia) seeks applications to fill two full-time positions at assistant or associate professor level at the Management and Public-Policy Unit. These positions are part of the School’s commitment to strengthening research and teaching that contribute to the strategic priorities of UASM, particularly through rigorous scholarship with relevance for organizations, public policy, and society. We seek candidates who combine an active research agenda with a strong commitment to research-informed teaching at the undergraduate and graduate levels. We welcome applications from aspiring and successful mid-career candidates who could qualify for the level of Associate Professor. 
+
+In particular, we are interested in candidates with: 
+
+A completed (or near completion) PhD in management, business administration, economics, social sciences, humanities or relevant field. 
+
+A desire to contribute to a successful and fast-growing educational environment. 
+
+A track record or potential for rigorous and impactful research, including publication in highly regarded international peer-reviewed journals and the ability to generate knowledge relevant to academic, managerial, policy, and societal stakeholders. 
+
+An enthusiasm and ability to contribute to undergraduate and postgraduate teaching, with a commitment to research-informed teaching that brings the candidate’s scholarship and disciplinary expertise into the classroom.  
+</jp_full_text>
+		<jp_keywords>business or economic history 
+
+management theory 
+
+empirical management 
+
+public policy, public management and economic development 
+
+innovation and technological change 
+
+organizational and managerial economics 
+
+business ethics 
+
+cultural management </jp_keywords>
+		<jp_status></jp_status>
+		<jp_new></jp_new>
+			<locations>
+			<location id="36708">
+			<country>COLOMBIA</country>
+			<state>Bogotá</state>
+			<city>Bogotá. D.C.</city>
+			</location>
+			</locations>
+			<JEL_Classifications>
+			<jel_class id="61675">
+			<jc_code>M1</jc_code>
+			<jc_description>Business Administration</jc_description>
+			</jel_class>
+			<jel_class id="61676">
+			<jc_code>Z0</jc_code>
+			<jc_description>General</jc_description>
+			</jel_class>
+			</JEL_Classifications>
+	</position>
+	<position jp_id="111478697">
+		<jp_section>Full-Time Nonacademic</jp_section>
+		<jp_title>Research Economist</jp_title>
+		<jp_institution>United States Department of Agriculture</jp_institution>
+		<jp_division>Economic Research Service</jp_division>
+		<jp_department></jp_department>
+		<jp_salary_range>$90,968 - $108,173</jp_salary_range>
+		<jp_agency_insertion_num>N/A</jp_agency_insertion_num>
+		<jp_application_deadline>2027-01-31 00:00:00</jp_application_deadline>
+		<jp_full_text>The Economic Research Service (ERS), United States Department of Agriculture, anticipates having positions available for applicants with strong research skills. The ERS mission is to anticipate trends and emerging issues in agriculture, food, the environment, and rural America and to conduct high-quality, objective economic research to inform and enhance public and private decision making. With over 200 staff, ERS is a primary source of economic information and research in the USDA.  ERS economists conduct timely, policy-relevant research on such issues as food demand and expenditures, international markets and trade, nutrition, health, and obesity, prices and industrial organization of food and commodity markets, farming risk and resilience, conservation programs, rural economic development, agricultural productivity and technology use, and farm finance. At ERS you'll find satisfaction in conducting rigorous and objective research on issues that matter in a collaborative and challenging environment. Positions are anticipated in the following specializations:
+•	food safety
+•	consumer economics 
+•	food market structure, prices, and expenditures
+•	food access and nutrition assistance
+•	food supply chain
+•	farm production and policy;
+•	agricultural productivity;
+•	livestock, nutrient management, and conservation policy;
+•	agricultural inputs (seeds, pesticide, biotech traits), input markets, and regulatory issues;
+•	trade policy and modeling;
+•	international trade
+•	risk management; and
+•	commodity analysis (crops and livestock, including organics).
+Current ERS career announcements are posted at https://erscareers.usajobs.gov/. Candidates seeking employment must apply via USAJOBS.gov for open positions. 
+For more information about ERS, visit https://ers.usda.gov/.
+
+</jp_full_text>
+		<jp_keywords>Applied economics</jp_keywords>
+		<jp_status></jp_status>
+		<jp_new></jp_new>
+			<locations>
+			<location id="36735">
+			<country>UNITED STATES</country>
+			<state>Missouri</state>
+			<city>Kansas City</city>
+			</location>
+			</locations>
+			<JEL_Classifications>
+			<jel_class id="61747">
+			<jc_code>C</jc_code>
+			<jc_description>Mathematical and Quantitative Methods</jc_description>
+			</jel_class>
+			<jel_class id="61748">
+			<jc_code>Q</jc_code>
+			<jc_description>Agricultural and Natural Resource Economics; Environmental and Ecological Economics</jc_description>
+			</jel_class>
+			<jel_class id="61749">
+			<jc_code>I</jc_code>
+			<jc_description>Health, Education, and Welfare</jc_description>
+			</jel_class>
+			<jel_class id="61750">
+			<jc_code>D</jc_code>
+			<jc_description>Microeconomics</jc_description>
+			</jel_class>
+			<jel_class id="61751">
+			<jc_code>F</jc_code>
+			<jc_description>International Economics</jc_description>
+			</jel_class>
+			<jel_class id="61752">
+			<jc_code>R</jc_code>
+			<jc_description>Urban, Rural, Regional, Real Estate, and Transportation Economics</jc_description>
+			</jel_class>
+			<jel_class id="61753">
+			<jc_code>L</jc_code>
+			<jc_description>Industrial Organization</jc_description>
+			</jel_class>
+			<jel_class id="61754">
+			<jc_code>O</jc_code>
+			<jc_description>Economic Development, Innovation, Technological Change, and Growth</jc_description>
+			</jel_class>
+			</JEL_Classifications>
+	</position>
+	<position jp_id="111478665">
+		<jp_section>US: Full-Time Academic (Permanent, Tenure Track or Tenured)</jp_section>
+		<jp_title>Assistant/Associate and Full Professor</jp_title>
+		<jp_institution>University of International Business and Economics (UIBE)</jp_institution>
+		<jp_division></jp_division>
+		<jp_department>China School of Banking and Finance (CSBF)</jp_department>
+		<jp_salary_range></jp_salary_range>
+		<jp_agency_insertion_num></jp_agency_insertion_num>
+		<jp_application_deadline>2026-12-24 00:00:00</jp_application_deadline>
+		<jp_full_text>China School of Banking and Finance (CSBF) (http://sbf.uibe.edu.cn/) at the University of International Business and Economics invites applications for a number of tenure-track faculty positions in the coming year. Ranks and fields for faculty positions are open in economics and finance. Please find our preferred areas and specializations in (but not limited to) those listed in Keywords.
+
+Our mission is to provide quality higher education, cutting-edge research, and to be engaged in extensive international academic cooperations. CSBF warmly welcomes applicants of all fields of economics and finance to share our further expansion.  
+
+Typical compensation packages include a competitive salary, starting research funds, and housing allowances. For distinguished established professors, we offer highly competitive compensations above the market level. Junior candidates are expected to have a Ph.D. degree by August 2027 and to display promising research capabilities. Senior candidates must have a Ph.D. degree and a strong research track record. Candidate interviews will be conducted virtually at a time to be advised.</jp_full_text>
+		<jp_keywords>International Finance
+Monetary Policy
+Bank Management
+AI+Finance
+FinTech
+Financial Engineering
+Corporate Finance
+Capital Markets and Entrepreneurship Finance</jp_keywords>
+		<jp_status></jp_status>
+		<jp_new></jp_new>
+			<locations>
+			<location id="36706">
+			<country>CHINA</country>
+			<state>Beijing</state>
+			<city>Beijing</city>
+			</location>
+			</locations>
+			<JEL_Classifications>
+			<jel_class id="61667">
+			<jc_code>00</jc_code>
+			<jc_description>00 - Default: Any Field</jc_description>
+			</jel_class>
+			</JEL_Classifications>
+	</position>
 	<position jp_id="111478659">
 		<jp_section>Full-Time Nonacademic</jp_section>
 		<jp_title>Research Scientist - General</jp_title>
@@ -317,13 +874,14 @@ About Shiv Nadar IoE: Located approximately 1.5 hours from Delhi International A
 		<jp_salary_range>The expected salary ranges for this job requisition at grade 21R is between $85,600-107,000 and at grade 22R is between $99,300 - $124,100.</jp_salary_range>
 		<jp_agency_insertion_num>26-116</jp_agency_insertion_num>
 		<jp_application_deadline>2026-12-15 00:00:00</jp_application_deadline>
-		<jp_full_text>The Associate Research Fellow/Research Fellow I will play a key role in advancing IFPRI’s research agenda on poverty, gender, and inclusion in low- and middle-income countries, particularly across Africa and South Asia. The position focuses on generating rigorous, policy-relevant evidence on social protection, poverty alleviation, gender equality, social inclusion, governance, and maternal and child health and nutrition programs.
+		<jp_full_text>The Associate Research Fellow/Research Fellow will join IFPRI's Poverty, Gender, and Inclusion Unit, conducting research on the Unit's themes including social protection, livelihood interventions for poverty alleviation, gender equality and women's empowerment, governance, and maternal and child health and nutrition programs.
 
-The successful candidate will design and implement impact evaluations and applied microeconomic research using primary and secondary data, employing advanced quantitative and econometric methods. Responsibilities include publishing high-quality research in peer-reviewed journals, communicating findings to governments, donors, development partners, and other stakeholders, and translating evidence into actionable policy recommendations.
+The successful candidate will design and implement impact evaluations and applied microeconomic research using primary and secondary data, employing advanced quantitative and econometric methods, and supporting mixed methods designs. Responsibilities include publishing in leading peer-reviewed journals; communicating findings to governments, donors, and development partners; and translating evidence into actionable policy recommendations to expand policy impact.
 
-In addition to research activities, the role involves developing research proposals, identifying funding opportunities, supporting donor reporting, managing stakeholder relationships, and helping build strategic partnerships. Research Fellows are also expected to take on greater leadership in proposal development and donor engagement.
+In addition, the role involves developing research proposals, identifying funding opportunities, supporting donor reporting, managing stakeholder relationships, and helping build strategic partnerships. Research Fellows will be expected to take a leadership role in proposal development and donor engagement, and will supervise junior colleagues.
 
-Candidates should possess a PhD in Economics, Agricultural Economics, Public Policy, or a related field; strong quantitative and analytical skills; and the ability to work effectively in multicultural, international environments. Experience with field research, survey implementation, and interdisciplinary collaboration is highly desirable.</jp_full_text>
+Candidates should possess a PhD in Economics, Agricultural Economics, Public Policy, or a related field; strong quantitative and analytical skills; and the ability to work effectively in multicultural, international environments. Experience with field research, survey implementation, and interdisciplinary collaboration is highly desirable.
+</jp_full_text>
 		<jp_keywords></jp_keywords>
 		<jp_status></jp_status>
 		<jp_new></jp_new>
@@ -340,21 +898,21 @@ Candidates should possess a PhD in Economics, Agricultural Economics, Public Pol
 			</location>
 			</locations>
 			<JEL_Classifications>
-			<jel_class id="61733">
-			<jc_code>J0</jc_code>
-			<jc_description>General</jc_description>
+			<jel_class id="61768">
+			<jc_code>J</jc_code>
+			<jc_description>Labor and Demographic Economics</jc_description>
 			</jel_class>
-			<jel_class id="61734">
-			<jc_code>O0</jc_code>
-			<jc_description>General</jc_description>
+			<jel_class id="61769">
+			<jc_code>Q</jc_code>
+			<jc_description>Agricultural and Natural Resource Economics; Environmental and Ecological Economics</jc_description>
 			</jel_class>
-			<jel_class id="61735">
-			<jc_code>Q0</jc_code>
-			<jc_description>General</jc_description>
+			<jel_class id="61770">
+			<jc_code>I</jc_code>
+			<jc_description>Health, Education, and Welfare</jc_description>
 			</jel_class>
-			<jel_class id="61736">
-			<jc_code>I0</jc_code>
-			<jc_description>General</jc_description>
+			<jel_class id="61771">
+			<jc_code>O</jc_code>
+			<jc_description>Economic Development, Innovation, Technological Change, and Growth</jc_description>
 			</jel_class>
 			</JEL_Classifications>
 	</position>
@@ -1260,10 +1818,7 @@ Research Papers
 Job Market Paper
 Cover Letter
 Curriculum Vitae (CV)
-Email: hod.eco@srmap.edu.in &amp;amp; recruitment@srmap.edu.in  
-
-Application Deadline: Full consideration-November 30, 2026, last date: January 31, 2027.
-</jp_full_text>
+Email: hod.eco@srmap.edu.in &amp;amp; recruitment@srmap.edu.in  </jp_full_text>
 		<jp_keywords>Computational Economics
 Computational Finance
 Financial Economics
@@ -7009,7 +7564,7 @@ https://advocacy.sba.gov/home/about/careers/job-board/research-economist/
 		<jp_department>Economics</jp_department>
 		<jp_salary_range>$100,000 - $110,000</jp_salary_range>
 		<jp_agency_insertion_num></jp_agency_insertion_num>
-		<jp_application_deadline>2026-12-01 00:00:00</jp_application_deadline>
+		<jp_application_deadline>2026-12-15 00:00:00</jp_application_deadline>
 		<jp_full_text>The Department of Economics at St. Lawrence University invites applications for one tenure-track position at the assistant professor level beginning August 2027. We seek candidates with evidence of successful teaching outcomes in investments and/or corporate finance at both the introductory and upper levels. The finance major is housed in the Department of Economics, which consists of 12 members covering a broad range of fields and interests (including finance and accounting). We have a highly successful Fed Challenge team, active investment and women in economics clubs. Students have access to our 14-terminal Bloomberg Finance Lab in the main library, and department faculty regularly teach using the Bloomberg terminals. The typical teaching assignment is 3 courses per semester consisting of 2 preparations per semester. We are committed to excellence in teaching and scholarship in a diverse liberal arts environment.
 
 Minimum Qualifications	
@@ -7192,40 +7747,6 @@ Preliminary interviews will be conducted online in mid-December. The appointment
 			</jel_class>
 			</JEL_Classifications>
 	</position>
-	<position jp_id="111478490">
-		<jp_section>US: Other Academic (Visiting or Temporary)</jp_section>
-		<jp_title>Assistant Teaching Professor</jp_title>
-		<jp_institution>University of Colorado Boulder</jp_institution>
-		<jp_division>Social Responsibility and Sustainability Division</jp_division>
-		<jp_department>Leeds School of Business</jp_department>
-		<jp_salary_range>$90,000 annually</jp_salary_range>
-		<jp_agency_insertion_num></jp_agency_insertion_num>
-		<jp_application_deadline>2026-12-04 00:00:00</jp_application_deadline>
-		<jp_full_text>The Leeds School of Business at the University of Colorado Boulder is hiring an Assistant Teaching Professor position in the Social Responsibility and Sustainability Division starting in Spring 2027. To apply, please submit your CV, Cover Letter, teaching statement and Evidence of Teaching excellence to our CU job portal. During the application process you will need to enter contact information for three references who may be contacted to write letters of recommendation later in the process. Full consideration will be given to applications submitted by November 28, 2026. This position will remain open until filled.
- 
-Application materials will not be accepted via email. 
-
-This is a two-year contract. The annual salary for this appointment is $90,000. We offer $2,000 (or more, if needed) for relocation moving expenses if moving from beyond a 50-mile radius from CU Boulder. 
-
-Our comprehensive benefits package includes medical, dental, and retirement plans; generous paid time off; tuition assistance for you and your dependents; and an ECO Pass for local transit. CU Boulder has been named one of Forbes' America's Best Large Employers, ranking #4 among large employers in Colorado and #28 among universities nationwide. 
-</jp_full_text>
-		<jp_keywords>Social Responsibility and Sustainability</jp_keywords>
-		<jp_status></jp_status>
-		<jp_new></jp_new>
-			<locations>
-			<location id="36490">
-			<country>UNITED STATES</country>
-			<state>Colorado</state>
-			<city>Boulder</city>
-			</location>
-			</locations>
-			<JEL_Classifications>
-			<jel_class id="61266">
-			<jc_code>M</jc_code>
-			<jc_description>Business Administration and Business Economics; Marketing; Accounting; Personnel Economics</jc_description>
-			</jel_class>
-			</JEL_Classifications>
-	</position>
 	<position jp_id="111478500">
 		<jp_section>US: Other Academic (Visiting or Temporary)</jp_section>
 		<jp_title>Postdoctoral Research Associate in Applied Economics (Health, Environment, Education)</jp_title>
@@ -7243,7 +7764,10 @@ The University of Illinois System is an equal opportunity employer, including bu
 
 Applicants with disabilities are encouraged to apply and may request a reasonable accommodation under the Americans with Disabilities Act (2008) to complete the application and/or interview process. Accommodations may also be requested on the basis of pregnancy, childbirth, and related conditions, or religion. Requests may be submitted through the reasonable accommodations portal, or by contacting the Accessibility &amp;amp; Accommodations Division of the Office for Access and Equity at 217-333-0885, or by emailing accessibility@illinois.edu.
 
-</jp_full_text>
+Minimum Qualifications:
+•	Ph.D. in economics or related field by the start of the position
+•	Advanced training in econometrics and related empirical methods
+•	Strong programming skills in Stata, R, Python, or similar software</jp_full_text>
 		<jp_keywords>Health Economics, Education, Environmental Economics and Public Economics
 </jp_keywords>
 		<jp_status></jp_status>
@@ -8350,40 +8874,6 @@ NYU</jp_keywords>
 			</jel_class>
 			</JEL_Classifications>
 	</position>
-	<position jp_id="111478462">
-		<jp_section>US: Other Academic (Visiting or Temporary)</jp_section>
-		<jp_title>Lecturer of Economics</jp_title>
-		<jp_institution>Perimeter College - Georgia State University</jp_institution>
-		<jp_division>Perimeter College</jp_division>
-		<jp_department>Department of Business</jp_department>
-		<jp_salary_range></jp_salary_range>
-		<jp_agency_insertion_num></jp_agency_insertion_num>
-		<jp_application_deadline>2026-12-04 00:00:00</jp_application_deadline>
-		<jp_full_text>Perimeter College invites applications for a lecturer in Economics. Lecturer positions are academic year (August-May) non-tenure track appointments, which may be renewed up to six (6) years. This is a teaching-focused position: 100% of the workload is instruction. Lecturers are responsible for providing 36 credit hours of instruction per academic year and maintaining weekly office hours. Perimeter College faculty maintain a campus presence, and the successful applicant will demonstrate a strong commitment to early undergraduate teaching and learning, and the ability to thrive in a highly diverse academic setting. Perimeter College is a multi-campus access institution, and the teaching assignment may be on any of the college’s campuses.
-
-For more information visit: https://facultycareers.gsu.edu/postings/7215</jp_full_text>
-		<jp_keywords>Economics Instructor, Economics Lecturer, Business, Academic, Non-tenure track</jp_keywords>
-		<jp_status></jp_status>
-		<jp_new></jp_new>
-			<locations>
-			<location id="36461">
-			<country>UNITED STATES</country>
-			<state>Georgia</state>
-			<city>Atlanta</city>
-			</location>
-			<location id="36462">
-			<country>UNITED STATES</country>
-			<state>Georgia</state>
-			<city>Atlanta</city>
-			</location>
-			</locations>
-			<JEL_Classifications>
-			<jel_class id="61231">
-			<jc_code>A</jc_code>
-			<jc_description>General Economics and Teaching</jc_description>
-			</jel_class>
-			</JEL_Classifications>
-	</position>
 	<position jp_id="111478501">
 		<jp_section>Full-Time Nonacademic</jp_section>
 		<jp_title>Economist</jp_title>
@@ -9168,45 +9658,6 @@ Duke is committed to encouraging and sustaining work and learning environments t
 			<jel_class id="61222">
 			<jc_code>00</jc_code>
 			<jc_description>00 - Default: Any Field</jc_description>
-			</jel_class>
-			</JEL_Classifications>
-	</position>
-	<position jp_id="111478461">
-		<jp_section>US: Full-Time Academic (Permanent, Tenure Track or Tenured)</jp_section>
-		<jp_title>Instructor or Assistant Professor of Economics</jp_title>
-		<jp_institution>Perimeter College - Georgia State University</jp_institution>
-		<jp_division>Perimeter College</jp_division>
-		<jp_department>Department of Business</jp_department>
-		<jp_salary_range></jp_salary_range>
-		<jp_agency_insertion_num></jp_agency_insertion_num>
-		<jp_application_deadline>2026-12-04 00:00:00</jp_application_deadline>
-		<jp_full_text>Perimeter College invites applications for a tenure-track instructor or assistant professor position in Economics. This is a teaching-focused position: 80% of the workload is instruction, with service and scholarly and creative activity accounting for 10% each. Perimeter faculty are responsible for providing 27-32 credit hours of instruction per academic year and engaging in service to the department, college, and university. Perimeter College faculty maintain a campus presence, and the successful applicant will demonstrate a strong commitment to early undergraduate teaching and learning, and the ability to thrive in a highly diverse academic setting. Perimeter College is a multi-campus access institution, and the teaching assignment may be on any of the college’s campuses.
-
-For more information visit: https://facultycareers.gsu.edu/postings/7227
-</jp_full_text>
-		<jp_keywords>Economics Instructor, Business, Instruction, Academic, Economics Lecturer</jp_keywords>
-		<jp_status></jp_status>
-		<jp_new></jp_new>
-			<locations>
-			<location id="36459">
-			<country>UNITED STATES</country>
-			<state>Georgia</state>
-			<city>Atlanta</city>
-			</location>
-			<location id="36460">
-			<country>UNITED STATES</country>
-			<state>Georgia</state>
-			<city>ATLANTA</city>
-			</location>
-			</locations>
-			<JEL_Classifications>
-			<jel_class id="61179">
-			<jc_code>A1</jc_code>
-			<jc_description>General Economics</jc_description>
-			</jel_class>
-			<jel_class id="61180">
-			<jc_code>M</jc_code>
-			<jc_description>Business Administration and Business Economics; Marketing; Accounting; Personnel Economics</jc_description>
 			</jel_class>
 			</JEL_Classifications>
 	</position>
@@ -19913,42 +20364,6 @@ Artificial Intelligence
 			</jel_class>
 			</JEL_Classifications>
 	</position>
-	<position jp_id="111478151">
-		<jp_section>US: Other Academic (Visiting or Temporary)</jp_section>
-		<jp_title>Postdoctoral Fellow in Global Entrepreneurship</jp_title>
-		<jp_institution>Northwestern University</jp_institution>
-		<jp_division></jp_division>
-		<jp_department>Roberta Buffett Institute for Global Affairs </jp_department>
-		<jp_salary_range>$64,000</jp_salary_range>
-		<jp_agency_insertion_num>LalBuffett2026-10-4</jp_agency_insertion_num>
-		<jp_application_deadline>2026-12-01 00:00:00</jp_application_deadline>
-		<jp_full_text>The Roberta Buffett Institute for Global Affairs and the Lal Initiative in Global Entrepreneurship invite applications for a full-time, fixed-term Postdoctoral Fellow beginning September 1, 2027, renewable for one additional year subject to performance and funding.
-
-The Fellow will join a new interdisciplinary initiative examining entrepreneurship in global, international, and cross-national contexts. Research may explore how entrepreneurship is shaped by governance, trade policy, geopolitical competition, technology and supply chains, migration, diaspora networks, and cross-border flows of capital, talent, and ideas.
-
-Responsibilities will include approximately 50% research, 30% teaching, and 20% program building. The Fellow will pursue an independent or collaborative research agenda, publish scholarly or policy work, present at conferences, develop business case studies, teach 1–2 undergraduate courses annually, advise students, and help organize events, workshops, and international partnerships.
-
-Applicants should be current Ph.D. candidates or recent graduates in a social science or business-related field, with the Ph.D. completed by June 2027. Candidates should have a research agenda focused on global entrepreneurship and evidence or strong potential for high-quality publication. Teaching experience, international research experience, and program-development interests are preferred.
-
-Salary: $64,000 and benefits and potential research/travel funding
-Application deadline: December 1, 2026</jp_full_text>
-		<jp_keywords></jp_keywords>
-		<jp_status></jp_status>
-		<jp_new></jp_new>
-			<locations>
-			<location id="36111">
-			<country>UNITED STATES</country>
-			<state>Illinois</state>
-			<city>Evanston</city>
-			</location>
-			</locations>
-			<JEL_Classifications>
-			<jel_class id="60407">
-			<jc_code>Y9</jc_code>
-			<jc_description>Other</jc_description>
-			</jel_class>
-			</JEL_Classifications>
-	</position>
 	<position jp_id="111478076">
 		<jp_section>US: Other Academic (Visiting or Temporary)</jp_section>
 		<jp_title>Postdoctoral Fellow</jp_title>
@@ -22903,58 +23318,6 @@ Teaching</jp_keywords>
 			<jel_class id="60160">
 			<jc_code>A2</jc_code>
 			<jc_description>Economic Education and Teaching of Economics</jc_description>
-			</jel_class>
-			</JEL_Classifications>
-	</position>
-	<position jp_id="111478072">
-		<jp_section>US: Full-Time Academic (Permanent, Tenure Track or Tenured)</jp_section>
-		<jp_title>Tenure Track Position in Artificial Intelligence and Operations Management</jp_title>
-		<jp_institution>The University of Texas at Austin</jp_institution>
-		<jp_division>The McCombs School of Business</jp_division>
-		<jp_department>Department of Information, Risk, and Operations Management</jp_department>
-		<jp_salary_range></jp_salary_range>
-		<jp_agency_insertion_num></jp_agency_insertion_num>
-		<jp_application_deadline>2026-12-01 00:00:00</jp_application_deadline>
-		<jp_full_text>Description
-The McCombs School of Business at The University of Texas at Austin invites applications for a faculty position in Artificial Intelligence and Operations Management, beginning in Fall 2027. We seek candidates with a strong commitment to high-quality research and teaching who can contribute to our undergraduate and graduate courses in Artificial Intelligence and Operations Management. We are particularly interested in candidates who use rigorous empirical and data-driven methods to address problems in application domains such as revenue management, supply chains, healthcare, retailing, transportation and logistics, and technology and operations.
-
-A successful candidate will be expected to establish an internationally recognized research program at The University of Texas at Austin, mentor graduate students, and teach at the undergraduate and graduate levels. The predominant mode of instruction and research is in person; accordingly, faculty appointed for employment shall reside in the proximate area of the work site for the duration of their appointment and be able to maintain a daily in-person schedule at the assigned work site.
-
-The McCombs School of Business, with its top-ranked faculty and educational programs, offers a stimulating and collegial environment for innovative research and teaching. The school’s research centers, including centers focused on supply chain management, electronic commerce, entrepreneurship, marketing, and energy management, provide opportunities to collaborate with colleagues across disciplines and interact with a range of industry partners in Austin, throughout Texas, and nationally.
-
-A background check will be conducted on applicants selected for the position prior to appointment.
-
-Qualifications
-A Ph.D. (or very near completion) from an accredited institution is required by the start date of the appointment.
-
-Application Instructions
-Applicants should submit a letter of interest, curriculum vitae, a job-market paper or other representative research manuscript, and a statement of research objectives and accomplishments. Three confidential letters of recommendation should also be submitted via Interfolio. Candidates with teaching experience should upload teaching evaluations.
-
-At their discretion, applicants with prior faculty experience, such as current assistant or associate professors, may defer submission of recommendation letters during the initial application stage. Such candidates will be asked to provide references if selected as finalists. Additional materials may also be requested after the initial review of applications.
-
-All materials should be submitted through Interfolio using the following link:
-apply.interfolio.com/194218
-
-The application deadline is December 1, 2026. Applications received by October 15, 2026, will also be considered for interviews at the INFORMS Annual Meeting on November 1, 2026.
-
-Please do not submit applications or updated materials via email.
-
-Equal Employment Opportunity Statement
-The University of Texas at Austin, as an equal opportunity/affirmative action employer, complies with all applicable federal and state laws regarding nondiscrimination and affirmative action. The University is committed to a policy of equal opportunity for all persons and does not discriminate on the basis of race, color, national origin, age, marital status, sex, sexual orientation, gender identity, gender expression, disability, religion, or veteran status in employment, educational programs and activities, and admissions.</jp_full_text>
-		<jp_keywords></jp_keywords>
-		<jp_status></jp_status>
-		<jp_new></jp_new>
-			<locations>
-			<location id="36027">
-			<country>UNITED STATES</country>
-			<state>Texas</state>
-			<city>Austin</city>
-			</location>
-			</locations>
-			<JEL_Classifications>
-			<jel_class id="60141">
-			<jc_code>M0</jc_code>
-			<jc_description>General</jc_description>
 			</jel_class>
 			</JEL_Classifications>
 	</position>
